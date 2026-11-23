@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.6.4](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.7.0](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,21 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.7 — 23 November 2026
+
+**Scrobble to Last.fm from any player.** What plays in Spotify, Apple Music,
+YouTube Music or any Windows player goes to your Last.fm profile, with "now
+playing" — and so do music videos on YouTube, when Last.fm recognizes the song.
+Connect it in Settings: last.fm opens so you can approve it, no password in the
+app. No duplicates: if a player already scrobbles by itself (Spotify connected to
+Last.fm, say), ScrobbleWall notices and leaves it alone, and it checks Last.fm
+before sending each play. **Your year in music** is a new wallpaper — plays,
+different artists and albums, your top five artists and albums and your song of
+the year, for this year or any year before. And a **mini player on the desktop**
+with previous, pause and next, sitting behind your windows. Also fixes repeated
+plays counted while a player was stuck on "playing".
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.7.0).
 
 ## New in 1.6.4 — 19 November 2026
 
@@ -96,7 +111,7 @@ the window.
 
 ScrobbleWall builds each wallpaper from your listening history. You can add an animated backdrop, including your own video. For interactive web backgrounds and other wallpaper types, see the [comparison with Lively Wallpaper](https://scrobblewall.com/vs-lively-wallpaper/).
 
-## Fourteen kinds of wallpaper
+## Fifteen kinds of wallpaper
 
 A listening history holds more than a ranking, so the rotation is not one
 picture that updates:
@@ -115,6 +130,7 @@ picture that updates:
 | **Forgotten album** | Something you played to death once and have not touched in years |
 | **Forgotten track** | The same, by song |
 | **On repeat** | What you played most times in a single day |
+| **Your year in music** | Plays, top five artists and albums and the song of the year — this year or any year before |
 | **Loved tracks** | Your latest loved tracks on Last.fm (needs a Last.fm account) |
 | **Friends listening** | What your Last.fm friends are playing right now (needs a Last.fm account) |
 
@@ -126,6 +142,8 @@ Collages, word clouds and top tracks cover the last week, month, three months, s
 
 ## Also
 
+- **Scrobbling to Last.fm** from any Windows player, optional, with no duplicates of what a player already sends.
+- **A mini player on the desktop** with previous, pause and next — behind your windows, never in the taskbar.
 - **An animated background** with eight included loops, including falling lights, or a video of your own. Covers and text stay still. Opacity, colour variation and speed are adjustable. Drawing and decoding pause when the desktop is covered; lightweight checks continue and memory can remain allocated. Resource use depends on your PC, monitors and video.
   [How it works.](https://scrobblewall.com/animated-wallpaper/)
 - **Clock, date and weather**, positioned in the corner you choose. Optional weather comes from Open-Meteo; requests share the selected coordinates and the connection’s public IP with the provider.
@@ -187,7 +205,7 @@ good.
 
 No telemetry, no analytics, no account. The history it keeps on your PC
 stays on your PC. It talks to Last.fm to read your public history (or public
-album and tag data), to cover art sources to fetch album art, and to
+album and tag data) and, only if you connect it, to send your plays; to cover art sources to fetch album art, and to
 Open-Meteo only if you turn the weather on. [Privacy page.](https://scrobblewall.com/privacy/)
 </details>
 
