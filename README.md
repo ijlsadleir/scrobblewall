@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.7.0](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.7.1](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,20 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.7.1 — 28 November 2026
+
+**Fixes for scrobbling and for music in the browser**, after a full review of
+how plays are recorded and sent. A player could stop being scrobbled about an
+hour after its first plays were sent, and the same song twice in a row could
+lose its second play. Songs by small bands on YouTube are sent when your Last.fm
+account already knows the song or the artist, and titles such as "Album | Song -
+Artist | Label", "Song - Artist" and YouTube's "Artist - Topic" channels are
+read properly. Another app or any browser video no longer hides the player that
+is playing. A Spotify song skipped and followed by a long silence is no longer
+sent, the same play is no longer sent twice after a long pause, and long songs
+wait until they finish.
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.7.1).
 
 ## New in 1.7 — 23 November 2026
 
