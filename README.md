@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.7.1](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.7.2](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,18 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.7.2 — 30 November 2026
+
+**Steadier wallpapers on several screens and no lost plays.** With several
+monitors, a wallpaper change could stop halfway (one screen updated, the other
+not) and leave temporary files behind; changes now finish. A play is no longer
+lost if the history was busy at the moment it had to be recorded, and a play
+already sent to Last.fm but not marked can no longer make a player look like it
+"already scrobbles by itself". If there was no internet when you signed in, the
+app now checks for new versions again after 15 minutes. ScrobbleWall is now an
+Ombuvia product and no longer asks for donations.
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.7.2).
 
 ## New in 1.7.1 — 28 November 2026
 
@@ -231,7 +243,7 @@ it is useful to say which type and which period. You can also write to
 
 ---
 
-<sub>ScrobbleWall is an independent project. It is not affiliated with,
+<sub>ScrobbleWall is an <a href="https://ombuvia.com/">Ombuvia</a> product. It is not affiliated with,
 endorsed by, or connected to Last.fm, CBS Interactive or Spotify. Album art belongs to
 its respective owners.
 <a href="https://www.last.fm/">Powered by AudioScrobbler</a>.</sub>
