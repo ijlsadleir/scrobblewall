@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.8.1](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.8.2](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,12 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.8.2 — 5 December 2026
+
+**Artists by minutes shows its period.** The year (or "All time") sat in the
+top right corner, where the desktop clock covered it; it now sits next to the
+title. [Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.8.2).
 
 ## New in 1.8.1 — 5 December 2026
 
