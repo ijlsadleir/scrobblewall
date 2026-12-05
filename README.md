@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.7.2](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.8.1](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,29 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.8.1 — 5 December 2026
+
+**Fixes for 1.8**, after a full review of the new version. With two displays and
+only one wallpaper available, the wallpaper could stop changing altogether;
+while music was playing, the rotation skipped half of your wallpapers, and
+"Change wallpaper now" could bring back the one already on screen. **Artists by
+minutes** is more accurate: plays of songs with no known length are estimated
+from the artist's average instead of counting as zero, and more songs are
+matched ("Remastered" editions, titles with a note after a dash). A passing
+failure while looking for an artist picture no longer leaves an album cover in
+its place for a month, and the animated background preview no longer gets stuck.
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.8.1).
+
+## New in 1.8 — 4 December 2026
+
+**Artists by minutes** is a new wallpaper: your top ten artists by estimated
+listening time, with a picture beside each name. It uses your Last.fm plays and
+looks up missing track lengths in MusicBrainz and Deezer. Choose a calendar year
+or all time for **Your year in music** and for the new chart, and pick Top 1, 4,
+8, 16 or 32 separately for each period in the collages. Previews show their
+progress, and the rotation shuffles in rounds to reduce repeats.
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.8.0).
 
 ## New in 1.7.2 — 30 November 2026
 
@@ -137,7 +160,7 @@ the window.
 
 ScrobbleWall builds each wallpaper from your listening history. You can add an animated backdrop, including your own video. For interactive web backgrounds and other wallpaper types, see the [comparison with Lively Wallpaper](https://scrobblewall.com/vs-lively-wallpaper/).
 
-## Fifteen kinds of wallpaper
+## Sixteen kinds of wallpaper
 
 A listening history holds more than a ranking, so the rotation is not one
 picture that updates:
@@ -157,6 +180,7 @@ picture that updates:
 | **Forgotten track** | The same, by song |
 | **On repeat** | What you played most times in a single day |
 | **Your year in music** | Plays, top five artists and albums and the song of the year — this year or any year before |
+| **Artists by minutes** | Your top ten artists by estimated listening time, for a year or all time (needs a Last.fm account) |
 | **Loved tracks** | Your latest loved tracks on Last.fm (needs a Last.fm account) |
 | **Friends listening** | What your Last.fm friends are playing right now (needs a Last.fm account) |
 
