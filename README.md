@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.8.3](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.8.4](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,15 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.8.4 — 7 December 2026
+
+**Song lyrics.** The wallpaper of the song that is playing can show its lyrics
+beside the cover, in the song title's typeface. With the animated background
+on, the line being sung sits in the middle, brighter, and the lyrics glide up
+in time with the music. That wallpaper gets a layout of its own; the others
+don't change. Off by default; lyrics come from [LRCLIB](https://lrclib.net).
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.8.4).
 
 ## New in 1.8.3 — 5 December 2026
 
@@ -206,6 +215,7 @@ Collages, word clouds and top tracks cover the last week, month, three months, s
 ## Also
 
 - **Scrobbling to Last.fm** from any Windows player, optional, with no duplicates of what a player already sends.
+- **Song lyrics** on the now-playing wallpaper, optional, following the song line by line with the animated background on.
 - **A mini player on the desktop** with previous, pause and next — behind your windows, never in the taskbar.
 - **An animated background** with eight included loops, including falling lights, or a video of your own. Covers and text stay still. Opacity, colour variation and speed are adjustable. Drawing and decoding pause when the desktop is covered; lightweight checks continue and memory can remain allocated. Resource use depends on your PC, monitors and video.
   [How it works.](https://scrobblewall.com/animated-wallpaper/)
