@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.8.5](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.8.6](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,15 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.8.6 — 19 December 2026
+
+**The wallpaper rotation no longer gets stuck.** At the end of a round, when
+only "Forgotten album" and "Forgotten track" were left, looking them up could
+take minutes and the wallpaper stopped changing. Now "nothing to show" is
+remembered for six hours, and if a search runs long the rotation moves on with
+a wallpaper that is already made.
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.8.6).
 
 ## New in 1.8.5 — 14 December 2026
 
