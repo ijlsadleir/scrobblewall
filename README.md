@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.8.6](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.9.0](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,22 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.9 — 2026-12-29
+
+<img src="https://scrobblewall.com/img/visuales-app.jpg" alt="The Visuals page of ScrobbleWall: a kaleidoscope that follows the music and a gallery of fractal styles">
+
+**Visuals: 18 fractals that dance to your music.** Like the visuals in the music
+players of the 90s, as your desktop background: spirals, tunnels, Mandelbrot and
+Julia sets, mandalas, ink, a neon sunset. The kick drum sends a ring of light
+through them, each part of the drawing follows its own band of the sound, and
+the colours come from the album cover on your wallpaper. Any player works. Off
+by default: turn them on in Visuals.
+
+**ScrobbleWall now closes when Windows asks it to**, instead of holding up the
+shutdown; the close button still only hides the window. If the app crashes, the
+details are saved in a file on your PC and never sent.
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.9.0).
 
 ## New in 1.8.6 — 19 December 2026
 
