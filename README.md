@@ -21,7 +21,7 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 
 <br>
 
-## New in 1.9 — 2026-12-29
+## New in 1.9 — 29 December 2026
 
 <img src="https://scrobblewall.com/img/visuales-app.jpg" alt="The Visuals page of ScrobbleWall: a kaleidoscope that follows the music and a gallery of fractal styles">
 
