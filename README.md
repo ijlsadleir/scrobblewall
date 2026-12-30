@@ -7,7 +7,7 @@
 **Turn your listening history into desktop wallpapers — from Spotify, Last.fm or any Windows player.**
 Free, for Windows 10 and 11. No account required: it can keep the history on your own PC.
 
-[Download 1.9.0](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
+[Download 1.9.1](https://github.com/ijlsadleir/scrobblewall/releases/latest) ·
 [Microsoft Store](https://apps.microsoft.com/detail/9nbkk63368tk) ·
 [Website](https://scrobblewall.com/) ·
 [What's new](https://scrobblewall.com/whats-new/) ·
@@ -20,6 +20,18 @@ Free, for Windows 10 and 11. No account required: it can keep the history on you
 <img src="https://scrobblewall.com/img/hero.jpg" alt="A desktop wallpaper showing an album cover on the right and the artist name on the left">
 
 <br>
+
+## New in 1.9.1 — 30 December 2026
+
+**Fixes for 1.9.** Visuals were drawn small and blurry on every PC and could
+stutter: the app measured each frame wrongly. They are now sharp and adapt to
+slower graphics cards in a couple of seconds. The clock, date and weather were
+missing in several cases (with music playing, with Visuals on, on a second
+screen): they now always show, and the time changes with the minute. In the
+Microsoft Store version the wallpaper could stay stuck on an old song after an
+update; the app now repairs its background engine when you open it. And the
+animated wallpaper uses about half the memory for its video.
+[Release notes](https://github.com/ijlsadleir/scrobblewall/releases/tag/v1.9.1).
 
 ## New in 1.9 — 29 December 2026
 
